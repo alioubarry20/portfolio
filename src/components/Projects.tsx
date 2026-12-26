@@ -13,6 +13,7 @@ import {
   type ProjectCategory,
 } from '../data/portfolio';
 import { ProjectModal } from './ProjectModal';
+import { Reveal } from './Reveal';
 import { SectionHeader } from './SectionHeader';
 
 const CATEGORIES: Array<'Tous' | ProjectCategory> = [
@@ -43,58 +44,63 @@ export function Projects() {
       className="border-t border-slate-800/70 py-20 sm:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <SectionHeader
-          index="03"
-          eyebrow="Projets & Labs"
-          title="Réalisations techniques et"
-          accentWord="laboratoires documentés."
-          description="Clique sur n’importe quelle carte pour explorer l’architecture détaillée et visualiser les captures de mes labs en plein écran."
-        />
+        <Reveal>
+          <SectionHeader
+            index="03"
+            eyebrow="Projets & Labs"
+            title="Réalisations techniques et"
+            accentWord="laboratoires documentés."
+            description="Clique sur n’importe quelle carte pour explorer l’architecture détaillée et visualiser les captures de mes labs en plein écran."
+          />
+        </Reveal>
 
         {/* Category Filters */}
-        <div
-          className="mb-10 flex flex-wrap items-center gap-2"
-          role="tablist"
-          aria-label="Filtrer les projets par domaine"
-        >
-          {CATEGORIES.map((category) => {
-            const isSelected = selectedCategory === category;
-            return (
-              <button
-                key={category}
-                type="button"
-                role="tab"
-                aria-selected={isSelected}
-                onClick={() => setSelectedCategory(category)}
-                className={`inline-flex items-center gap-2 rounded-xl border px-4 py-2 text-xs font-semibold transition sm:text-sm ${
-                  isSelected
-                    ? 'border-sky-500/50 bg-sky-500/15 text-sky-300'
-                    : 'border-slate-800 bg-obsidian-900/70 text-slate-400 hover:border-slate-700 hover:text-slate-200'
-                }`}
-              >
-                <span>{category}</span>
-                <span
-                  className={`rounded-md px-1.5 py-0.5 font-mono text-[11px] ${
+        <Reveal delay={80}>
+          <div
+            className="mb-10 flex flex-wrap items-center gap-2"
+            role="tablist"
+            aria-label="Filtrer les projets par domaine"
+          >
+            {CATEGORIES.map((category) => {
+              const isSelected = selectedCategory === category;
+              return (
+                <button
+                  key={category}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  onClick={() => setSelectedCategory(category)}
+                  className={`inline-flex items-center gap-2 rounded-xl border px-4 py-2 text-xs font-semibold transition duration-200 sm:text-sm ${
                     isSelected
-                      ? 'bg-sky-500/20 text-sky-200'
-                      : 'bg-obsidian-950 text-slate-500'
+                      ? 'border-sky-500/50 bg-sky-500/15 text-sky-300 shadow-sm shadow-sky-500/15'
+                      : 'border-slate-800 bg-obsidian-900/70 text-slate-400 hover:-translate-y-0.5 hover:border-slate-700 hover:text-slate-200'
                   }`}
                 >
-                  {countFor(category)}
-                </span>
-              </button>
-            );
-          })}
-        </div>
+                  <span>{category}</span>
+                  <span
+                    className={`rounded-md px-1.5 py-0.5 font-mono text-[11px] ${
+                      isSelected
+                        ? 'bg-sky-500/20 text-sky-200'
+                        : 'bg-obsidian-950 text-slate-500'
+                    }`}
+                  >
+                    {countFor(category)}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </Reveal>
 
         {/* Projects Grid */}
         <div className="grid gap-6 md:grid-cols-2">
-          {filteredProjects.map((project) => {
+          {filteredProjects.map((project, idx) => {
             const cover = project.images[0];
             return (
               <article
-                key={project.id}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-obsidian-900/80 transition duration-300 hover:border-sky-500/40 hover:bg-obsidian-900"
+                key={`${selectedCategory}-${project.id}`}
+                style={{ animationDelay: `${Math.min(idx, 5) * 65}ms` }}
+                className="animate-card-in group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-obsidian-900/80 shadow-md shadow-black/25 transition duration-300 hover:-translate-y-1.5 hover:border-sky-500/45 hover:bg-obsidian-900 hover:shadow-xl hover:shadow-sky-500/[0.08]"
               >
                 {/* Preview area */}
                 <button
@@ -108,7 +114,7 @@ export function Projects() {
                       src={cover.src}
                       alt={cover.caption}
                       loading="lazy"
-                      className="h-full w-full object-cover object-top transition duration-500 group-hover:scale-[1.03]"
+                      className="h-full w-full object-cover object-top transition duration-500 group-hover:scale-105"
                     />
                   )}
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-obsidian-950/80 via-obsidian-950/15 to-transparent" />
@@ -132,7 +138,7 @@ export function Projects() {
                         {project.images.length}
                       </span>
                     )}
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full border border-slate-700/80 bg-obsidian-950/85 text-slate-200 backdrop-blur-sm transition group-hover:border-sky-400 group-hover:text-sky-300">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full border border-slate-700/80 bg-obsidian-950/85 text-slate-200 backdrop-blur-sm transition duration-300 group-hover:rotate-12 group-hover:border-sky-400 group-hover:text-sky-300">
                       <ArrowUpRight className="h-4 w-4" />
                     </span>
                   </div>
@@ -192,7 +198,7 @@ export function Projects() {
                         href={project.githubUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-1.5 rounded-lg border border-slate-800 bg-obsidian-950 px-3 py-1.5 font-mono text-xs text-slate-300 transition hover:border-slate-700 hover:text-white"
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-slate-800 bg-obsidian-950 px-3 py-1.5 font-mono text-xs text-slate-300 transition hover:border-sky-500/40 hover:text-white"
                       >
                         <Github className="h-3.5 w-3.5" />
                         <span>Dépôt GitHub</span>
@@ -210,18 +216,20 @@ export function Projects() {
         </div>
 
         {/* Link to all GitHub repos */}
-        <div className="mt-10 text-center">
-          <a
-            href={`${PROFILE.githubUrl}?tab=repositories`}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-obsidian-900 px-5 py-3 text-sm font-medium text-slate-300 transition hover:border-sky-500/40 hover:text-white"
-          >
-            <Github className="h-4 w-4 text-sky-400" />
-            <span>Voir tous mes dépôts publics sur GitHub (@{PROFILE.githubHandle})</span>
-            <ArrowUpRight className="h-4 w-4 text-slate-500" />
-          </a>
-        </div>
+        <Reveal delay={160}>
+          <div className="mt-10 text-center">
+            <a
+              href={`${PROFILE.githubUrl}?tab=repositories`}
+              target="_blank"
+              rel="noreferrer"
+              className="group inline-flex items-center gap-2 rounded-xl border border-slate-800 bg-obsidian-900 px-5 py-3 text-sm font-medium text-slate-300 transition duration-200 hover:-translate-y-0.5 hover:border-sky-500/40 hover:text-white"
+            >
+              <Github className="h-4 w-4 text-sky-400" />
+              <span>Voir tous mes dépôts publics sur GitHub (@{PROFILE.githubHandle})</span>
+              <ArrowUpRight className="h-4 w-4 text-slate-500 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-sky-300" />
+            </a>
+          </div>
+        </Reveal>
       </div>
 
       <ProjectModal

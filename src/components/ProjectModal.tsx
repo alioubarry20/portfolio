@@ -63,7 +63,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
       onClick={onClose}
     >
       <div
-        className="relative max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-2xl border border-slate-700/80 bg-obsidian-900 shadow-2xl"
+        className="animate-modal-in relative max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-2xl border border-slate-700/80 bg-obsidian-900 shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Top bar */}
