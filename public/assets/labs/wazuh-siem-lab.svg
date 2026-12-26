@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="#090F1D"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <rect x="28" y="24" width="904" height="44" rx="8" fill="#111827" stroke="#1E293B"/>
+  <circle cx="48" cy="46" r="5" fill="#38BDF8"/>
+  <text x="64" y="50" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="13" font-weight="600">HOMELAB WAZUH SIEM · SIMULATION D'ATTAQUE, DÉTECTION &amp; DURCISSEMENT</text>
+  <text x="912" y="50" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">VMNET4 · 10.0.2.0/24</text>
+
+  <!-- Node 1: Kali -->
+  <rect x="44" y="138" width="248" height="206" rx="12" fill="#111827" stroke="#F43F5E" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="64" y="156" width="112" height="22" rx="6" fill="#F43F5E" fill-opacity="0.14"/>
+  <text x="120" y="171" text-anchor="middle" fill="#FDA4AF" font-family="ui-monospace, monospace" font-size="11" font-weight="600">ATTACQUANT</text>
+  <text x="168" y="210" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="18" font-weight="700">Kali Linux</text>
+  <text x="168" y="234" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12">10.0.2.50</text>
+  <text x="168" y="268" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">• Reconnaissance Nmap</text>
+  <text x="168" y="290" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">• Brute-force SSH (Hydra)</text>
+  <text x="168" y="312" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">• Exploitation Web DVWA</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="292" y1="240" x2="356" y2="240" stroke="#F43F5E" stroke-width="2" stroke-dasharray="6 4"/>
+  <polygon points="356,234 368,240 356,246" fill="#F43F5E"/>
+  <text x="328" y="226" text-anchor="middle" fill="#FDA4AF" font-family="ui-monospace, monospace" font-size="10">Attaque</text>
+
+  <!-- Node 2: Ubuntu Target -->
+  <rect x="368" y="138" width="248" height="206" rx="12" fill="#111827" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="388" y="156" width="128" height="22" rx="6" fill="#F59E0B" fill-opacity="0.14"/>
+  <text x="452" y="171" text-anchor="middle" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="11" font-weight="600">CIBLE + AGENT</text>
+  <text x="492" y="210" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="18" font-weight="700">Ubuntu Server 22.04</text>
+  <text x="492" y="234" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12">10.0.2.128</text>
+  <text x="492" y="268" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">• Apache2 + DVWA</text>
+  <text x="492" y="290" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">• SSH Password Auth</text>
+  <text x="492" y="312" text-anchor="middle" fill="#10B981" font-family="ui-monospace, monospace" font-size="11">• Wazuh Agent 4.7.5</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="616" y1="240" x2="674" y2="240" stroke="#38BDF8" stroke-width="2"/>
+  <polygon points="674,234 686,240 674,246" fill="#38BDF8"/>
+  <text x="650" y="226" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="10">Logs / Alertes</text>
+
+  <!-- Node 3: Wazuh Manager -->
+  <rect x="686" y="138" width="232" height="206" rx="12" fill="#111827" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="704" y="156" width="116" height="22" rx="6" fill="#0EA5E9" fill-opacity="0.16"/>
+  <text x="762" y="171" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">BLUE TEAM SIEM</text>
+  <text x="802" y="210" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="18" font-weight="700">Wazuh Manager</text>
+  <text x="802" y="234" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12">10.0.2.10</text>
+  <text x="802" y="268" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">• Dashboard &amp; Indexer</text>
+  <text x="802" y="290" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">• Détection temps réel</text>
+  <text x="802" y="312" text-anchor="middle" fill="#10B981" font-family="ui-monospace, monospace" font-size="11">• Corrélation MITRE</text>
+
+  <!-- Bottom Hardening Bar -->
+  <rect x="44" y="390" width="874" height="104" rx="12" fill="#0F172A" stroke="#10B981" stroke-opacity="0.4"/>
+  <text x="70" y="422" fill="#34D399" font-family="ui-monospace, monospace" font-size="12" font-weight="600">REMÉDIATION &amp; DURCISSEMENT (HARDENING) VALIDÉS</text>
+  <text x="70" y="452" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="12">[1] Désactivation auth SSH par mot de passe   [2] Politique mots de passe forts   [3] Correction config Apache / DVWA</text>
+  <text x="70" y="476" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Cycle complet : Reconnaissance → Exploitation → Détection SIEM → Remédiation</text>
+</svg>

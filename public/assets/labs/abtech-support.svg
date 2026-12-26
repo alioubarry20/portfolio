@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="#090F1D"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <rect x="28" y="24" width="904" height="44" rx="8" fill="#111827" stroke="#1E293B"/>
+  <circle cx="48" cy="46" r="5" fill="#10B981"/>
+  <text x="64" y="50" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="13" font-weight="600">AB-TECH · SUPPORT IT, MAINTENANCE &amp; DÉPLOIEMENT SYSTÈMES</text>
+  <text x="912" y="50" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12">DAKAR · FREELANCE</text>
+
+  <rect x="52" y="122" width="268" height="330" rx="14" fill="#111827" stroke="#334155"/>
+  <text x="80" y="164" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">01 // DIAGNOSTIC</text>
+  <text x="80" y="200" fill="#F8FAFC" font-family="sans-serif" font-size="19" font-weight="700">Pannes matérielles</text>
+  <text x="80" y="226" fill="#F8FAFC" font-family="sans-serif" font-size="19" font-weight="700">&amp; logicielles</text>
+  <text x="80" y="274" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Audit postes &amp; disques</text>
+  <text x="80" y="302" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Résolution d'incidents</text>
+  <text x="80" y="330" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Sauvegarde &amp; reprise</text>
+  <text x="80" y="358" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Optimisation système</text>
+
+  <rect x="346" y="122" width="268" height="330" rx="14" fill="#111827" stroke="#38BDF8" stroke-opacity="0.55"/>
+  <text x="374" y="164" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">02 // SYSTÈMES</text>
+  <text x="374" y="200" fill="#F8FAFC" font-family="sans-serif" font-size="19" font-weight="700">Déploiement OS</text>
+  <text x="374" y="226" fill="#F8FAFC" font-family="sans-serif" font-size="19" font-weight="700">&amp; logiciels</text>
+  <text x="374" y="274" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Réinstallation Windows</text>
+  <text x="374" y="302" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Postes Linux (Fedora/Ubuntu)</text>
+  <text x="374" y="330" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Suites bureautiques</text>
+  <text x="374" y="358" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Pilotes &amp; sécurité poste</text>
+
+  <rect x="640" y="122" width="268" height="330" rx="14" fill="#111827" stroke="#334155"/>
+  <text x="668" y="164" fill="#34D399" font-family="ui-monospace, monospace" font-size="12" font-weight="600">03 // RÉSEAUX</text>
+  <text x="668" y="200" fill="#F8FAFC" font-family="sans-serif" font-size="19" font-weight="700">Équipements</text>
+  <text x="668" y="226" fill="#F8FAFC" font-family="sans-serif" font-size="19" font-weight="700">locaux &amp; sécurité</text>
+  <text x="668" y="274" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Routeurs &amp; commutateurs</text>
+  <text x="668" y="302" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Pare-feu périmétriques</text>
+  <text x="668" y="330" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Connectivité LAN / Wi-Fi</text>
+  <text x="668" y="358" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Accompagnement clients</text>
+</svg>

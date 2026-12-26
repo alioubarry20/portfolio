@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Fichiers sources locaux conservés hors du dépôt (copies optimisées dans public/assets/)
+/CV.pdf
+/AlioubarryCV.pdf
+/Maphoto.jpeg

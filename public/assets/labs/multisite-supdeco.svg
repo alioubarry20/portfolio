@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.6"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090F1D"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="28" y="24" width="904" height="44" rx="8" fill="#111827" stroke="#1E293B"/>
+  <circle cx="48" cy="46" r="5" fill="#10B981"/>
+  <text x="64" y="50" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="13" font-weight="600">ARCHITECTURE MULTI-SITES SUPDECO · HUB &amp; SPOKE VPN IPSEC IKEv2</text>
+  <text x="912" y="50" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12">EVE-NG · FORTIGATE</text>
+
+  <!-- IPsec tunnels -->
+  <path d="M 390 190 L 210 315" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <path d="M 570 190 L 750 315" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <rect x="225" y="226" width="136" height="26" rx="13" fill="#0B192C" stroke="#38BDF8" stroke-opacity="0.6"/>
+  <text x="293" y="243" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="11">IPsec IKEv2 Tunnel</text>
+  <rect x="600" y="226" width="136" height="26" rx="13" fill="#0B192C" stroke="#38BDF8" stroke-opacity="0.6"/>
+  <text x="668" y="243" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="11">IPsec IKEv2 Tunnel</text>
+
+  <!-- HUB: Dakar -->
+  <rect x="330" y="96" width="300" height="128" rx="12" fill="#111827" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="346" y="110" width="96" height="22" rx="6" fill="#0EA5E9" fill-opacity="0.16"/>
+  <text x="394" y="125" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">HUB · SIÈGE</text>
+  <text x="480" y="156" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="18" font-weight="700">FortiDakar (FortiGate)</text>
+  <text x="480" y="178" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">VPN Concentrator · Policies · VLANs</text>
+  <text x="480" y="204" text-anchor="middle" fill="#10B981" font-family="ui-monospace, monospace" font-size="11">AD supdeco.local · DHCP Centralisé</text>
+
+  <!-- AD & DHCP Server Box below Hub -->
+  <line x1="480" y1="224" x2="480" y2="338" stroke="#64748B" stroke-width="2"/>
+  <rect x="366" y="338" width="228" height="148" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="480" y="366" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">SERVICES CENTRAUX</text>
+  <text x="480" y="392" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">Windows Server AD DS</text>
+  <text x="480" y="416" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Domaine : supdeco.local</text>
+  <text x="480" y="438" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">OUs par site &amp; service</text>
+  <text x="480" y="460" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">DHCP Multi-VLAN + Relais</text>
+
+  <!-- SPOKE 1: Thiès -->
+  <rect x="52" y="315" width="260" height="170" rx="12" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <rect x="70" y="331" width="90" height="22" rx="6" fill="#10B981" fill-opacity="0.15"/>
+  <text x="115" y="346" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="11" font-weight="600">SPOKE 01</text>
+  <text x="182" y="382" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="17" font-weight="700">Agence Thiès</text>
+  <text x="182" y="408" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">FortiGate · DHCP Relay</text>
+  <rect x="74" y="428" width="216" height="38" rx="8" fill="#0B1120" stroke="#1E293B"/>
+  <text x="182" y="451" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="11">VLANs Segm. · OU=Thies</text>
+
+  <!-- SPOKE 2: Saint-Louis -->
+  <rect x="648" y="315" width="260" height="170" rx="12" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <rect x="666" y="331" width="90" height="22" rx="6" fill="#10B981" fill-opacity="0.15"/>
+  <text x="711" y="346" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="11" font-weight="600">SPOKE 02</text>
+  <text x="778" y="382" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="17" font-weight="700">Agence Saint-Louis</text>
+  <text x="778" y="408" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">FortiGate · DHCP Relay</text>
+  <rect x="670" y="428" width="216" height="38" rx="8" fill="#0B1120" stroke="#1E293B"/>
+  <text x="778" y="451" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="11">VLANs Segm. · OU=Saint-Louis</text>
+</svg>

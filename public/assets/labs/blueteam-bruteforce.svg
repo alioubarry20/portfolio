@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="#090F1D"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <rect x="28" y="24" width="904" height="44" rx="8" fill="#111827" stroke="#1E293B"/>
+  <circle cx="48" cy="46" r="5" fill="#F59E0B"/>
+  <text x="64" y="50" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="13" font-weight="600">TP CYBERSÉCURITÉ · FORCE BRUTE (SSH / FTP) &amp; SYN FLOOD — ANALYSE &amp; DÉFENSE</text>
+  <text x="912" y="50" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12">WIRESHARK · IPTABLES</text>
+
+  <!-- Left panel: Attacks -->
+  <rect x="44" y="98" width="416" height="396" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="72" y="134" fill="#FDA4AF" font-family="ui-monospace, monospace" font-size="12" font-weight="600">01 // SCÉNARIOS D'ATTAQUE (KALI → METASPLOITABLE 2)</text>
+
+  <rect x="72" y="156" width="360" height="92" rx="10" fill="#0B1120" stroke="#1E293B"/>
+  <text x="92" y="186" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">Force brute FTP &amp; SSH</text>
+  <text x="92" y="210" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Nmap · Metasploit Framework</text>
+  <text x="92" y="230" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">Identification de comptes à mots de passe faibles</text>
+
+  <rect x="72" y="266" width="360" height="92" rx="10" fill="#0B1120" stroke="#1E293B"/>
+  <text x="92" y="296" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">Simulation contrôlée SYN Flood</text>
+  <text x="92" y="320" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">hping3 · Saturation handshake TCP (SYN)</text>
+  <text x="92" y="340" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">Observation de l'impact sur les connexions</text>
+
+  <rect x="72" y="376" width="360" height="92" rx="10" fill="#0B1120" stroke="#1E293B"/>
+  <text x="92" y="406" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">Analyse paquets Wireshark</text>
+  <text x="92" y="430" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11">tcp.flags.syn == 1 &amp;&amp; tcp.flags.ack == 0</text>
+  <text x="92" y="450" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">Capture des échanges TCP et anomalies de flux</text>
+
+  <!-- Right panel: Defenses -->
+  <rect x="500" y="98" width="416" height="396" rx="12" fill="#111827" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="528" y="134" fill="#34D399" font-family="ui-monospace, monospace" font-size="12" font-weight="600">02 // MESURES DE DÉFENSE &amp; REMÉDIATION</text>
+
+  <rect x="528" y="156" width="360" height="106" rx="10" fill="#0B1120" stroke="#10B981" stroke-opacity="0.35"/>
+  <text x="548" y="186" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">Filtrage réseau iptables</text>
+  <text x="548" y="212" fill="#34D399" font-family="ui-monospace, monospace" font-size="11">$ iptables -A INPUT -p tcp --syn -m limit</text>
+  <text x="548" y="236" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Limitation de débit &amp; blocage IP source</text>
+
+  <rect x="528" y="280" width="360" height="92" rx="10" fill="#0B1120" stroke="#1E293B"/>
+  <text x="548" y="310" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">Verrouillage des comptes faibles</text>
+  <text x="548" y="334" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Durcissement SSH &amp; politique d'authentification</text>
+  <text x="548" y="354" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">Réduction directe de la surface d'attaque</text>
+
+  <rect x="528" y="390" width="360" height="78" rx="10" fill="#0B1120" stroke="#1E293B"/>
+  <text x="548" y="420" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">Étude Fail2ban &amp; compatibilité</text>
+  <text x="548" y="444" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">Analyse des contraintes sur OS cible ancien</text>
+</svg>

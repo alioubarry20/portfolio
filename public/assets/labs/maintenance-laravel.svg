@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="#090F1D"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <rect x="28" y="24" width="904" height="44" rx="8" fill="#111827" stroke="#1E293B"/>
+  <circle cx="48" cy="46" r="5" fill="#F59E0B"/>
+  <text x="64" y="50" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="13" font-weight="600">MAINTENANCE INTERNE · APPLICATION WEB DE GESTION DES TICKETS</text>
+  <text x="912" y="50" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12">LARAVEL · VITE · MYSQL</text>
+
+  <!-- Frontend -->
+  <rect x="52" y="138" width="250" height="260" rx="12" fill="#111827" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="78" y="176" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11" font-weight="600">FRONTEND SPA</text>
+  <text x="78" y="210" fill="#F8FAFC" font-family="sans-serif" font-size="18" font-weight="700">Interface Utilisateur</text>
+  <text x="78" y="246" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Signalement de panne</text>
+  <text x="78" y="274" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Catégories (IT, Élec...)</text>
+  <text x="78" y="302" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Suivi d'état en direct</text>
+  <text x="78" y="330" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• JavaScript / Vite</text>
+
+  <line x1="302" y1="268" x2="354" y2="268" stroke="#38BDF8" stroke-width="2"/>
+  <polygon points="354,262 366,268 354,274" fill="#38BDF8"/>
+
+  <!-- Backend -->
+  <rect x="366" y="138" width="250" height="260" rx="12" fill="#111827" stroke="#F59E0B" stroke-opacity="0.5"/>
+  <text x="392" y="176" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="11" font-weight="600">BACKEND API</text>
+  <text x="392" y="210" fill="#F8FAFC" font-family="sans-serif" font-size="18" font-weight="700">Laravel (PHP)</text>
+  <text x="392" y="246" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Routes REST API</text>
+  <text x="392" y="274" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Authentification &amp; rôles</text>
+  <text x="392" y="302" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Gestion des tickets</text>
+  <text x="392" y="330" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Journal d'interventions</text>
+
+  <line x1="616" y1="268" x2="668" y2="268" stroke="#10B981" stroke-width="2"/>
+  <polygon points="668,262 680,268 668,274" fill="#10B981"/>
+
+  <!-- Database -->
+  <rect x="680" y="138" width="228" height="260" rx="12" fill="#111827" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="706" y="176" fill="#34D399" font-family="ui-monospace, monospace" font-size="11" font-weight="600">PERSISTANCE</text>
+  <text x="706" y="210" fill="#F8FAFC" font-family="sans-serif" font-size="18" font-weight="700">Base MySQL</text>
+  <text x="706" y="246" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Utilisateurs</text>
+  <text x="706" y="274" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Demandes &amp; statuts</text>
+  <text x="706" y="302" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Équipements / salles</text>
+  <text x="706" y="330" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12">• Historique complet</text>
+</svg>
