@@ -203,10 +203,10 @@ export function Hero() {
                   <div className="group relative overflow-hidden rounded-xl bg-obsidian-950">
                     <img
                       src={PROFILE.photoUrl}
-                      alt={`Portrait de ${PROFILE.fullName}`}
-                      className="aspect-[4/3] w-full object-cover object-top transition duration-500 group-hover:scale-[1.03]"
+                      alt={`${PROFILE.fullName} en laboratoire réseau`}
+                      className="aspect-[4/3] w-full object-cover object-center transition duration-500 group-hover:scale-[1.03]"
                     />
-                    <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-obsidian-950/90 via-obsidian-950/30 to-transparent" />
+                    <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-obsidian-950/85 via-obsidian-950/25 to-transparent" />
                     <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 rounded-md border border-slate-700/80 bg-obsidian-950/85 px-2.5 py-1 font-mono text-[11px] text-slate-200 backdrop-blur-sm">
                         <MapPin className="h-3 w-3 text-sky-400" />

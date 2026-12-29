@@ -76,7 +76,7 @@ export const PROFILE = {
   githubHandle: 'alioubarry20',
   linkedinUrl: 'https://www.linkedin.com/in/mamadou-aliou-barry-514099366',
   credlyUrl: 'https://www.credly.com/users/mamadou-aliou-barry.1f5cbe45',
-  photoUrl: './assets/Maphoto.jpeg',
+  photoUrl: './assets/photo-lab.jpg',
   cvUrl: './assets/CV-Mamadou-Aliou-Barry.pdf',
   cvFilename: 'CV-Mamadou-Aliou-Barry.pdf',
   intro:
